@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dapur Rasa Pati - Profil Toko</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigasi Atas -->
+  <nav class="top-nav">
+    <a href="#">Beranda</a>
+    <a href="#">Cara Pesan</a>
+    <a href="#">Mitra UMKM</a>
+    <a href="#">Tentang Kami</a>
+  </nav>
+
+  <!-- Header Brand, Ikon & Pencarian -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand">PASAR<span>PATI</span></div>
+        <div class="actions">
+          <button type="button" class="icon-btn" aria-label="Keranjang">🛒</button>
+          <button type="button" class="icon-btn" aria-label="Notifikasi">🔔</button>
+          <a href="#" class="btn-login">Masuk</a>
+        </div>
+      </div>
+      <form class="search-box" onsubmit="event.preventDefault();">
+        <input type="search" placeholder="Cari menu katering, snack, minuman...">
+        <button type="submit" aria-label="Cari">🔍</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- Konten Profil Toko -->
+  <main class="store-card">
+    <img src="banner.jpg" alt="Banner Dapur Rasa Pati" class="banner">
+
+    <section class="store-profile">
+      <img src="logo.png" alt="Logo Dapur Rasa Pati" class="store-logo">
+      <div class="store-info">
+        <h1>Dapur Rasa Pati</h1>
+        <div class="badges">
+          <span class="badge online">● Online 5 menit lalu</span>
+          <span class="badge">📍 Pati Kota</span>
+          <span class="badge">★ 4,9 (120 ulasan)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Produk -->
+    <section class="products">
+      <h2>Menu Pilihan</h2>
+      <div class="product-grid">
+        <article class="product-item">
+          <img src="produk1.jpg" alt="Snack Box Premium">
+          <div class="product-detail">
+            <h3>Snack Box Premium</h3>
+            <p class="price">Rp 15.000</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Snack%20Box%20Premium" target="_blank" class="btn-wa">Pesan via WA</a>
+          </div>
+        </article>
+
+        <article class="product-item">
+          <img src="produk2.jpg" alt="Nasi Kotak Ayam Bakar">
+          <div class="product-detail">
+            <h3>Nasi Kotak Ayam Bakar</h3>
+            <p class="price">Rp 25.000</p>
+            <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20pesan%20Nasi%20Kotak%20Ayam%20Bakar" target="_blank" class="btn-wa">Pesan via WA</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
